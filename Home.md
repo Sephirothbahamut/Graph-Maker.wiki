@@ -1,5 +1,6 @@
 Welcome to the Graph-Maker wiki!
 The download section is [here](Download).
+Example of current functionalities [here](https://youtu.be/-M9-SNcKVjU).
 
 Graph Maker is a program focused on graphs visualization and algorithms testing on graphs.
 It can be used in command line only mode or with a window. The command line takes care of directly written scripts or running scripts contained in files. The scripts directly affect the graph visualization when the window is open.
